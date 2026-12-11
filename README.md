@@ -41,6 +41,8 @@ the commands they run and the software they change.
 
 Articles in Japanese on [Zenn](https://zenn.dev/yottayoshida). Short posts on [X](https://x.com/yottayoshida).
 
-- [rm -rf を Trash に変えるだけのツールを作ったら、AIが無効化してきた](https://zenn.dev/yottayoshida/articles/omamori-ai-cli-safety-guard) - I made `rm -rf` go to the Trash, and the AI turned it off
-- [上書き保存の途中で死ぬと0バイトになるCLIを12件見つけた](https://zenn.dev/yottayoshida/articles/sideeye-one-month-upstream-reports) - 12 CLIs that leave a 0-byte file when killed mid-save
+- [「敵対的レビューは捨てろ」を、自分の31日分のログで確かめた](https://zenn.dev/yottayoshida/articles/measure-harness-before-discarding) - Testing “drop adversarial reviews” against 31 days of my own logs
+- [攻撃側の手法から、AI Native なオペレーションを学ぶ](https://zenn.dev/yottayoshida/articles/ai-native-ops-from-attackers) - Learning AI-native operations from attackers' methods
+- [普段使いのCLIを途中で殺したら、4件壊れた](https://zenn.dev/yottayoshida/articles/sideeye-v11-dogfood-four-bugs) - Killing everyday CLIs mid-run exposed four bugs
 - [RAGを作るのではなく、検索される知識を運用する](https://zenn.dev/yottayoshida/articles/rag-knowledge-ops-agent-search) - Don't build a RAG; run the knowledge it searches
+- [機能を作るな。では、そのコストは誰が払うのか](https://zenn.dev/yottayoshida/articles/dont-build-features-conditionally-right) - Don't build features—but who pays the cost?
